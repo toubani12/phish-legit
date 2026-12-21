@@ -1,0 +1,95 @@
+{
+  "created_utc": "2026-12-21T15:36:51+00:00",
+  "raw_file": "data/raw/mendeley_smishing/Mendeley_Dataset_5971.csv",
+  "raw_sha256": "649844f1c62a6b27e145eaf17a65f7010c56c390e11a794ea8329993a05ba71e",
+  "raw_rows": 5971,
+  "raw_label_counts": {
+    "ham": 4844,
+    "Smishing": 616,
+    "spam": 466,
+    "Spam": 23,
+    "smishing": 22
+  },
+  "label_case_variants_merged": 639,
+  "rows_changed_by_cleaning": 1374,
+  "leading_tab_or_space_removed": 161,
+  "rows_with_U+FFFD_replaced": 145,
+  "rows_with_phone_masked": 727,
+  "rows_with_email_masked": 23,
+  "rows_with_secret_masked": 4,
+  "missing_text": 0,
+  "empty_after_cleaning_dropped": 0,
+  "uci_overlap_by_label": {
+    "ham": {
+      "ham": 4391,
+      "smishing": 0,
+      "spam": 0
+    },
+    "none": {
+      "ham": 453,
+      "smishing": 263,
+      "spam": 163
+    },
+    "spam": {
+      "ham": 0,
+      "smishing": 375,
+      "spam": 326
+    }
+  },
+  "conflicting_texts": 37,
+  "conflicting_rows_dropped": 74,
+  "conflict_label_pairs": {
+    "smishing+spam": 37
+  },
+  "exact_duplicates_dropped": 229,
+  "exact_duplicates_dropped_by_label": {
+    "smishing": 189,
+    "spam": 22,
+    "ham": 18
+  },
+  "near_duplicate_pairs": 225,
+  "groups": 5475,
+  "groups_with_more_than_one_message": 141,
+  "messages_in_multi_message_groups": 334,
+  "largest_group_size": 7,
+  "groups_with_mixed_original_labels": 13,
+  "mixed_groups_label_sets": {
+    "smishing+spam": 13
+  },
+  "final_rows": 5668,
+  "final_counts": {
+    "ham": {
+      "test": 724,
+      "train": 3379,
+      "val": 723
+    },
+    "smishing": {
+      "test": 62,
+      "train": 288,
+      "val": 62
+    },
+    "spam": {
+      "test": 63,
+      "train": 303,
+      "val": 64
+    }
+  },
+  "binary_task_counts": {
+    "train": {
+      "n": 3667,
+      "phishing": 288,
+      "phishing_rate": 0.0785
+    },
+    "val": {
+      "n": 785,
+      "phishing": 62,
+      "phishing_rate": 0.079
+    },
+    "test": {
+      "n": 786,
+      "phishing": 62,
+      "phishing_rate": 0.0789
+    }
+  },
+  "corpus_sha256": "f1dd5796c223feee796e5a440b3da3bbb7e751d97b51f838a61ba4288e0931f6"
+}

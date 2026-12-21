@@ -1,0 +1,11 @@
+{
+  "legacy_synthetic_raw": 2000,
+  "legacy_synthetic_after_dedup": 1548,
+  "hard_cases": 40,
+  "counts": {
+    "hard_cases_handwritten/0": 24,
+    "hard_cases_handwritten/1": 16,
+    "legacy_synthetic_lab04/0": 1164,
+    "legacy_synthetic_lab04/1": 384
+  }
+}

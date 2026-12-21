@@ -1,0 +1,157 @@
+{
+  "environment": {
+    "date_utc": "2026-12-21T16:02:22+00:00",
+    "python": "3.14.5",
+    "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+    "cpu": "Apple M1 Pro",
+    "ram_gb": 16.0,
+    "torch": "2.16.0",
+    "torch_threads": 4,
+    "device": "cpu",
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.4",
+    "pandas": "3.1.0",
+    "scipy": "1.18.1",
+    "git_commit": "2aa9485efbbf3031d00c3f77701afd08b13aa1ba",
+    "git_dirty": true
+  },
+  "seeds": {
+    "split": 42,
+    "nn": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "deployed_seed": 0
+  },
+  "data": {
+    "corpus_sha256": "f1dd5796c223feee796e5a440b3da3bbb7e751d97b51f838a61ba4288e0931f6",
+    "external_sha256": "559afd0d52e7ce8076c1a79e53fd849574d791306e13cf9e2029e2db4710fc2c",
+    "n_train": 3667,
+    "n_val": 785,
+    "n_test": 786
+  },
+  "normalisation": {
+    "lower": true,
+    "mask_url": true,
+    "mask_email": true,
+    "mask_phone": true,
+    "mask_num": true
+  },
+  "configs": {
+    "logreg": {
+      "features": "word12+char25",
+      "C": 0.3,
+      "class_weight": null
+    },
+    "mlp": {
+      "features": "word12+char25",
+      "hidden": [
+        512,
+        128
+      ],
+      "dropout": 0.2,
+      "lr": 0.001,
+      "weight_decay": 0.0,
+      "batch_size": 32,
+      "pos_weight": null
+    },
+    "simplernn": {
+      "min_freq": 2,
+      "emb_dim": 128,
+      "hidden": 64,
+      "dropout": 0.5,
+      "lr": 0.001,
+      "weight_decay": 0.0,
+      "batch_size": 32,
+      "max_len": 64,
+      "pos_weight": null
+    },
+    "lstm": {
+      "min_freq": 2,
+      "emb_dim": 64,
+      "hidden": 128,
+      "dropout": 0.5,
+      "lr": 0.001,
+      "weight_decay": 0.0,
+      "batch_size": 32,
+      "max_len": 64,
+      "pos_weight": "balanced"
+    }
+  },
+  "baselines": {
+    "logreg": {
+      "features": "word12",
+      "C": 1.0,
+      "class_weight": null
+    },
+    "mlp": {
+      "hidden": [
+        256,
+        64
+      ],
+      "dropout": 0.3,
+      "lr": 0.001,
+      "weight_decay": 0.0,
+      "batch_size": 64,
+      "pos_weight": null,
+      "features": "word12"
+    },
+    "simplernn": {
+      "emb_dim": 64,
+      "hidden": 64,
+      "dropout": 0.3,
+      "lr": 0.001,
+      "weight_decay": 0.0,
+      "batch_size": 64,
+      "max_len": 64,
+      "pos_weight": null,
+      "min_freq": 2
+    },
+    "lstm": {
+      "emb_dim": 64,
+      "hidden": 64,
+      "dropout": 0.3,
+      "lr": 0.001,
+      "weight_decay": 0.0,
+      "batch_size": 64,
+      "max_len": 64,
+      "pos_weight": null,
+      "min_freq": 2
+    }
+  },
+  "search_budget": {
+    "logreg": "grid 42 configs",
+    "mlp": "random 16 of 192",
+    "simplernn": "random 16 of 384",
+    "lstm": "random 16 of 384 (same configs as SimpleRNN)",
+    "selection_seed": 0,
+    "tolerance_ap": 0.002
+  },
+  "thresholds": {
+    "logreg": {
+      "reference": 0.5,
+      "val_f1_optimal": 0.18724385404843638
+    },
+    "mlp": {
+      "reference": 0.5,
+      "val_f1_optimal": 0.4931052625179291
+    },
+    "simplernn": {
+      "reference": 0.5,
+      "val_f1_optimal": 0.4168793857097626
+    },
+    "lstm": {
+      "reference": 0.5,
+      "val_f1_optimal": 0.918472409248352
+    }
+  },
+  "n_params": {
+    "logreg": 36812,
+    "mlp": 18913537,
+    "simplernn": 380609,
+    "lstm": 283521
+  }
+}

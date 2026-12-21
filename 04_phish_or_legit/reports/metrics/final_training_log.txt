@@ -1,0 +1,50 @@
+logreg    baseline  seed 0 params     10,658 fit    0.2s thr 0.193 valF1 0.984
+logreg    optimized seed 0 params     36,812 fit    0.5s thr 0.187 valF1 0.984
+mlp       baseline  seed 0 params  2,744,961 fit    5.8s thr 0.389 valF1 0.968
+mlp       baseline  seed 1 params  2,744,961 fit    3.6s thr 0.097 valF1 0.976
+mlp       baseline  seed 2 params  2,744,961 fit    3.3s thr 0.125 valF1 0.968
+mlp       baseline  seed 3 params  2,744,961 fit    3.1s thr 0.289 valF1 0.968
+mlp       baseline  seed 4 params  2,744,961 fit    3.4s thr 0.202 valF1 0.976
+mlp       optimized seed 0 params 18,913,537 fit   21.3s thr 0.493 valF1 0.976
+mlp       optimized seed 1 params 18,913,537 fit   20.9s thr 0.555 valF1 0.984
+mlp       optimized seed 2 params 18,913,537 fit   48.6s thr 0.398 valF1 0.984
+mlp       optimized seed 3 params 18,913,537 fit   21.4s thr 0.119 valF1 0.976
+mlp       optimized seed 4 params 18,913,537 fit   20.7s thr 0.156 valF1 0.992
+simplernn baseline  seed 0 params    192,449 fit   13.8s thr 0.663 valF1 0.935
+simplernn baseline  seed 1 params    192,449 fit   11.7s thr 0.624 valF1 0.976
+simplernn baseline  seed 2 params    192,449 fit   10.0s thr 0.668 valF1 0.935
+simplernn baseline  seed 3 params    192,449 fit   10.1s thr 0.336 valF1 0.952
+simplernn baseline  seed 4 params    192,449 fit   14.6s thr 0.169 valF1 0.930
+simplernn optimized seed 0 params    380,609 fit   10.2s thr 0.417 valF1 0.968
+simplernn optimized seed 1 params    380,609 fit   10.5s thr 0.462 valF1 0.959
+simplernn optimized seed 2 params    380,609 fit    7.8s thr 0.449 valF1 0.952
+simplernn optimized seed 3 params    380,609 fit   18.6s thr 0.944 valF1 0.952
+simplernn optimized seed 4 params    380,609 fit    9.3s thr 0.164 valF1 0.944
+lstm      baseline  seed 0 params    217,409 fit   20.2s thr 0.051 valF1 0.952
+lstm      baseline  seed 1 params    217,409 fit   13.8s thr 0.337 valF1 0.952
+lstm      baseline  seed 2 params    217,409 fit   12.5s thr 0.613 valF1 0.960
+lstm      baseline  seed 3 params    217,409 fit   20.4s thr 0.758 valF1 0.943
+lstm      baseline  seed 4 params    217,409 fit   22.2s thr 0.381 valF1 0.960
+lstm      optimized seed 0 params    283,521 fit   25.2s thr 0.918 valF1 0.976
+lstm      optimized seed 1 params    283,521 fit   17.4s thr 0.588 valF1 0.952
+lstm      optimized seed 2 params    283,521 fit   21.8s thr 0.543 valF1 0.968
+lstm      optimized seed 3 params    283,521 fit   31.9s thr 0.235 valF1 0.952
+lstm      optimized seed 4 params    283,521 fit   20.0s thr 0.878 valF1 0.959
+{
+  "logreg": {
+    "reference": 0.5,
+    "val_f1_optimal": 0.18724385404843638
+  },
+  "mlp": {
+    "reference": 0.5,
+    "val_f1_optimal": 0.4931052625179291
+  },
+  "simplernn": {
+    "reference": 0.5,
+    "val_f1_optimal": 0.4168793857097626
+  },
+  "lstm": {
+    "reference": 0.5,
+    "val_f1_optimal": 0.918472409248352
+  }
+}

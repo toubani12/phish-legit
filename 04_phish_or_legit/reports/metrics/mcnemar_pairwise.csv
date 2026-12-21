@@ -1,0 +1,13 @@
+set,model_a,model_b,a_right_b_wrong,a_wrong_b_right,p_value,p_value_bonferroni
+test,logreg,mlp,5,2,0.453125,1.0
+test,logreg,simplernn,9,3,0.14599609375,0.8759765625
+test,logreg,lstm,4,2,0.6875,1.0
+test,mlp,simplernn,7,4,0.548828125,1.0
+test,mlp,lstm,3,4,1.0,1.0
+test,simplernn,lstm,3,7,0.34375,1.0
+external,logreg,mlp,82,174,9.01079314461602e-09,5.406475886769612e-08
+external,logreg,simplernn,273,252,0.3827512726517999,1.0
+external,logreg,lstm,169,242,0.0003709193334702319,0.0022255160008213914
+external,mlp,simplernn,297,184,2.906733871861635e-07,1.744040323116981e-06
+external,mlp,lstm,241,222,0.4028819538629638,1.0
+external,simplernn,lstm,268,362,0.00020603748938571807,0.0012362249363143084

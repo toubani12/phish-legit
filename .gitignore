@@ -8,3 +8,14 @@ wheels/
 
 # Virtual environments
 .venv
+
+# macOS / editors / notebooks
+.DS_Store
+.ipynb_checkpoints/
+
+# local virtual environment of the legacy lab
+04_phish_or_legit/.lab4env/
+
+# External test data: no explicit licence -> not redistributed; rebuild with `python -m src.data.fetch`
+04_phish_or_legit/data/external/
+04_phish_or_legit/data/processed/external_test.csv

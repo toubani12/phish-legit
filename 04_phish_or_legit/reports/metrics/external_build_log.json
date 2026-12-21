@@ -1,0 +1,54 @@
+{
+  "smishtank_sha256": "55dd9a19d48b51a86acd35b97cfa50f77453488434498521ce1f6ba5d52bef15",
+  "smishtank_raw_rows": 1062,
+  "exais_parsed_rows": 5240,
+  "exais_by_occasion_label": {
+    "receive/ham": 2028,
+    "receive/spam": 2167,
+    "send/ham": 862,
+    "send/spam": 183
+  },
+  "after_empty_removed": {
+    "exais_sms_2015": 4195,
+    "smishtank_2024": 1062
+  },
+  "external_conflicting_rows_dropped": 304,
+  "external_exact_duplicates_dropped": {
+    "exais_sms_2015": 1089,
+    "smishtank_2024": 101
+  },
+  "overlap_with_main_corpus_exact": {
+    "exais_sms_2015": 1
+  },
+  "overlap_with_main_corpus_near_dup": {},
+  "final_counts": {
+    "exais_sms_2015/ham": 1561,
+    "exais_sms_2015/spam": 1251,
+    "smishtank_2024/smishing": 950
+  },
+  "final_groups": 3528,
+  "smishtank_categories": {
+    "Account Alert": 275,
+    "Advertisement": 237,
+    "Delivery": 141,
+    "Other": 80,
+    "Wrong Number/Romance Scam": 65,
+    "Finance/Crypto": 60,
+    "Prize/Contest": 53,
+    "Job Advertisement": 23,
+    "Lawsuits/Settlements": 12,
+    "Loans/Credit": 4
+  },
+  "years": {
+    "exais_sms_2015/2010": 2,
+    "exais_sms_2015/2011": 5,
+    "exais_sms_2015/2012": 8,
+    "exais_sms_2015/2013": 175,
+    "exais_sms_2015/2014": 2045,
+    "exais_sms_2015/2015": 214,
+    "exais_sms_2015/2016": 181,
+    "smishtank_2024/2022": 278,
+    "smishtank_2024/2023": 672
+  },
+  "external_sha256": "559afd0d52e7ce8076c1a79e53fd849574d791306e13cf9e2029e2db4710fc2c"
+}
