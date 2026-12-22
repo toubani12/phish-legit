@@ -1,0 +1,161 @@
+model,category,label,pred,p,text
+logreg,legit_sensitive_terms,0.0,0,0.07576300925336099,Your bank statement for March is now available in the app. No action is needed.
+logreg,legit_sensitive_terms,0.0,0,0.09714924555731834,Reminder: your password will expire in 7 days. Change it from the settings page when you next log in.
+logreg,legit_sensitive_terms,0.0,0,0.17531721052497348,Your parcel was delivered to the front desk at 14:32. Thanks for shopping with us.
+logreg,legit_sensitive_terms,0.0,1,0.20822395220132411,Your verification code is 482913. It expires in 10 minutes.
+logreg,legit_sensitive_terms,0.0,0,0.15594178387157853,Payment of 45.00 to the electricity company was successful. Your new balance is 312.40.
+logreg,legit_sensitive_terms,0.0,0,0.08025686946991539,"Congratulations on your new job! Let's celebrate on Friday, my treat."
+logreg,legit_sensitive_terms,0.0,0,0.11949033967654524,"Your account login from a new device was confirmed. If this was you, you can ignore this message."
+logreg,negation,0.0,0,0.08861786436071614,We will never ask for your PIN or password by text message. Do not share your code with anyone.
+logreg,negation,0.0,0,0.02032200322561263,"I did not win anything, the lottery was a joke lol. See you tonight."
+logreg,negation,0.0,0,0.042900443063576904,"Don't worry, the bank fixed the card issue. No need to call them again."
+logreg,negation,0.0,0,0.06964991861355156,"This is not urgent, reply whenever you can about the account for the club."
+logreg,negation,1.0,0,0.17267224675228965,Your account is not verified. Do not ignore this message or it will be suspended: verify-acct-secure.com
+logreg,negation,1.0,0,0.0937336599589622,"You have not paid the toll fee. Avoid a late penalty, do not delay: pay at tolls-service-pay.top"
+logreg,very_short,0.0,0,0.024156373361086583,ok
+logreg,very_short,0.0,0,0.08874244479026615,Call me
+logreg,very_short,0.0,0,0.024079547740543362,On my way
+logreg,very_short,0.0,0,0.04384890048743616,Thanks!
+logreg,very_short,1.0,1,0.2503101360394798,Verify now: secure-login-id.xyz
+logreg,very_short,1.0,1,0.8806000289746206,Claim your prize: <phone>
+logreg,very_short,1.0,1,0.7630010751277617,Account locked. Call <phone>
+logreg,long,0.0,0,0.04227368741729715,"Hi everyone, quick update about Saturday: the trip to the lake is still on. We will meet at the bus station at 8am, bring water, a hat and something to eat. The bus costs 5 each, please bring exact change. If it rains we will move it to next week and I will text you all on Friday evening. Let me know if you cannot make it so I can tell the driver how many seats we need."
+logreg,long,0.0,0,0.10646586233461316,"Dear parents, the school will close at 1pm on Thursday because of the staff training day. Lunch will be served at 11:30 as usual. Please arrange for your children to be collected on time. The homework club is cancelled this week and will restart on Monday. Thank you for your understanding, the school office."
+logreg,long,1.0,1,0.4016832543516541,"Dear customer, we detected unusual activity on your online banking account and as a precaution some features have been temporarily restricted. To restore full access you must confirm your identity within 24 hours, otherwise your account and cards will be permanently blocked for your protection. Please confirm your personal details and card information using our secure portal: secure-banking-verify.com/restore. We apologise for the inconvenience."
+logreg,long,1.0,1,0.23558167719841563,"Hello, this is the delivery service. We attempted to deliver your package today but the address details were incomplete. Your package is now held at our local depot and will be returned to the sender after 48 hours. To schedule a new delivery you must pay a small redelivery fee of 1.99 and confirm your address at parcel-redelivery-help.info. Thank you for choosing our service."
+logreg,spelling_variant,1.0,1,0.3411162921849105,Your acc0unt has been bl0cked. Ver1fy your identity at paypa1-secure.com
+logreg,spelling_variant,1.0,1,0.4471750102837633,"URGENT: y0ur b@nk card is suspended, cal1 us now on <phone>"
+logreg,spelling_variant,1.0,1,0.3024466957754966,"C l a i m your r e w a r d now, you have been selected: free-gift-claim.top"
+logreg,spelling_variant,0.0,0,0.06046640355848867,"Gr8 news, c u 2moro at the caf, dont b late lol"
+logreg,spelling_variant,0.0,0,0.08986257987754856,"Thx 4 the pic, its gr8. Will call u l8r"
+logreg,no_url,1.0,1,0.20982931837964358,"Your bank card has been blocked due to suspicious activity. Reply with your full name, card number and PIN to unlock it."
+logreg,no_url,1.0,0,0.08284072968349909,"Hi Mum, I lost my phone and this is my new number. Can you send me 200 for a new phone today? I will pay you back."
+logreg,no_url,1.0,1,0.24777418986416996,This is the tax office. You owe unpaid taxes and a warrant will be issued. Call <phone> immediately to settle.
+logreg,no_url,0.0,0,0.0552877328977305,"Hi Mum, my phone died, I'm using Sam's. Will be home by 7, don't wait for dinner."
+logreg,no_url,0.0,0,0.10534493363832477,The meeting is moved to room 204 at 3pm. Please bring the printed report.
+logreg,with_url,0.0,0,0.13753627452657383,Here are the photos from the wedding: https://photos.google.com/share/abc123
+logreg,with_url,0.0,0,0.14504214962485318,The lecture slides are online at https://www.university.edu/courses/nlp
+logreg,with_url,0.0,1,0.214661056223764,Track your order on the official site: https://www.amazon.com/your-orders
+logreg,with_url,1.0,1,0.20472335559544275,Your parcel is on hold. Pay the customs fee here: http://bit.ly/3xYz12 to release it.
+logreg,with_url,1.0,1,0.33209330363729656,Netflix: your payment failed. Update your billing details at netflix-billing-update.com within 24h.
+logreg,with_url,1.0,1,0.23808822495250828,USPS: your package could not be delivered. Confirm your address: usps-redelivery.top/track
+mlp,legit_sensitive_terms,0.0,0,0.0023731489200145006,Your bank statement for March is now available in the app. No action is needed.
+mlp,legit_sensitive_terms,0.0,0,0.2907904386520386,Reminder: your password will expire in 7 days. Change it from the settings page when you next log in.
+mlp,legit_sensitive_terms,0.0,0,0.024258406832814217,Your parcel was delivered to the front desk at 14:32. Thanks for shopping with us.
+mlp,legit_sensitive_terms,0.0,1,0.9884926080703735,Your verification code is 482913. It expires in 10 minutes.
+mlp,legit_sensitive_terms,0.0,0,0.008745049126446247,Payment of 45.00 to the electricity company was successful. Your new balance is 312.40.
+mlp,legit_sensitive_terms,0.0,0,0.1493276208639145,"Congratulations on your new job! Let's celebrate on Friday, my treat."
+mlp,legit_sensitive_terms,0.0,1,0.7589638233184814,"Your account login from a new device was confirmed. If this was you, you can ignore this message."
+mlp,negation,0.0,0,0.004136137664318085,We will never ask for your PIN or password by text message. Do not share your code with anyone.
+mlp,negation,0.0,0,1.729172254272271e-07,"I did not win anything, the lottery was a joke lol. See you tonight."
+mlp,negation,0.0,0,4.3911393731832504e-05,"Don't worry, the bank fixed the card issue. No need to call them again."
+mlp,negation,0.0,0,0.01800602115690708,"This is not urgent, reply whenever you can about the account for the club."
+mlp,negation,1.0,1,0.9627627730369568,Your account is not verified. Do not ignore this message or it will be suspended: verify-acct-secure.com
+mlp,negation,1.0,0,0.007061811629682779,"You have not paid the toll fee. Avoid a late penalty, do not delay: pay at tolls-service-pay.top"
+mlp,very_short,0.0,0,0.0009558795136399567,ok
+mlp,very_short,0.0,0,0.16992993652820587,Call me
+mlp,very_short,0.0,0,0.0002981116122100502,On my way
+mlp,very_short,0.0,0,0.003161243861541152,Thanks!
+mlp,very_short,1.0,1,0.9784820675849915,Verify now: secure-login-id.xyz
+mlp,very_short,1.0,1,0.9999278783798218,Claim your prize: <phone>
+mlp,very_short,1.0,1,0.9993681311607361,Account locked. Call <phone>
+mlp,long,0.0,0,5.845264716697329e-09,"Hi everyone, quick update about Saturday: the trip to the lake is still on. We will meet at the bus station at 8am, bring water, a hat and something to eat. The bus costs 5 each, please bring exact change. If it rains we will move it to next week and I will text you all on Friday evening. Let me know if you cannot make it so I can tell the driver how many seats we need."
+mlp,long,0.0,0,4.604756895787432e-07,"Dear parents, the school will close at 1pm on Thursday because of the staff training day. Lunch will be served at 11:30 as usual. Please arrange for your children to be collected on time. The homework club is cancelled this week and will restart on Monday. Thank you for your understanding, the school office."
+mlp,long,1.0,1,0.9961608648300171,"Dear customer, we detected unusual activity on your online banking account and as a precaution some features have been temporarily restricted. To restore full access you must confirm your identity within 24 hours, otherwise your account and cards will be permanently blocked for your protection. Please confirm your personal details and card information using our secure portal: secure-banking-verify.com/restore. We apologise for the inconvenience."
+mlp,long,1.0,0,0.1539895087480545,"Hello, this is the delivery service. We attempted to deliver your package today but the address details were incomplete. Your package is now held at our local depot and will be returned to the sender after 48 hours. To schedule a new delivery you must pay a small redelivery fee of 1.99 and confirm your address at parcel-redelivery-help.info. Thank you for choosing our service."
+mlp,spelling_variant,1.0,1,0.9955459833145142,Your acc0unt has been bl0cked. Ver1fy your identity at paypa1-secure.com
+mlp,spelling_variant,1.0,1,0.9993504881858826,"URGENT: y0ur b@nk card is suspended, cal1 us now on <phone>"
+mlp,spelling_variant,1.0,1,0.9968607425689697,"C l a i m your r e w a r d now, you have been selected: free-gift-claim.top"
+mlp,spelling_variant,0.0,0,4.975603587809019e-05,"Gr8 news, c u 2moro at the caf, dont b late lol"
+mlp,spelling_variant,0.0,0,0.006342800334095955,"Thx 4 the pic, its gr8. Will call u l8r"
+mlp,no_url,1.0,1,0.9991268515586853,"Your bank card has been blocked due to suspicious activity. Reply with your full name, card number and PIN to unlock it."
+mlp,no_url,1.0,0,5.734621481678914e-06,"Hi Mum, I lost my phone and this is my new number. Can you send me 200 for a new phone today? I will pay you back."
+mlp,no_url,1.0,1,0.9955190420150757,This is the tax office. You owe unpaid taxes and a warrant will be issued. Call <phone> immediately to settle.
+mlp,no_url,0.0,0,1.5793402781127952e-05,"Hi Mum, my phone died, I'm using Sam's. Will be home by 7, don't wait for dinner."
+mlp,no_url,0.0,0,0.0004301242879591882,The meeting is moved to room 204 at 3pm. Please bring the printed report.
+mlp,with_url,0.0,1,0.6230967044830322,Here are the photos from the wedding: https://photos.google.com/share/abc123
+mlp,with_url,0.0,1,0.863132894039154,The lecture slides are online at https://www.university.edu/courses/nlp
+mlp,with_url,0.0,1,0.9787150621414185,Track your order on the official site: https://www.amazon.com/your-orders
+mlp,with_url,1.0,1,0.9121649265289307,Your parcel is on hold. Pay the customs fee here: http://bit.ly/3xYz12 to release it.
+mlp,with_url,1.0,1,0.9978153705596924,Netflix: your payment failed. Update your billing details at netflix-billing-update.com within 24h.
+mlp,with_url,1.0,1,0.9867178201675415,USPS: your package could not be delivered. Confirm your address: usps-redelivery.top/track
+simplernn,legit_sensitive_terms,0.0,0,0.000530209974385798,Your bank statement for March is now available in the app. No action is needed.
+simplernn,legit_sensitive_terms,0.0,0,0.0005334141314961016,Reminder: your password will expire in 7 days. Change it from the settings page when you next log in.
+simplernn,legit_sensitive_terms,0.0,0,0.0006333369528874755,Your parcel was delivered to the front desk at 14:32. Thanks for shopping with us.
+simplernn,legit_sensitive_terms,0.0,0,0.0007464706432074308,Your verification code is 482913. It expires in 10 minutes.
+simplernn,legit_sensitive_terms,0.0,0,0.002382338047027588,Payment of 45.00 to the electricity company was successful. Your new balance is 312.40.
+simplernn,legit_sensitive_terms,0.0,0,0.00047840780462138355,"Congratulations on your new job! Let's celebrate on Friday, my treat."
+simplernn,legit_sensitive_terms,0.0,0,0.0007779777515679598,"Your account login from a new device was confirmed. If this was you, you can ignore this message."
+simplernn,negation,0.0,0,0.0005419945809990168,We will never ask for your PIN or password by text message. Do not share your code with anyone.
+simplernn,negation,0.0,0,0.0005360573995858431,"I did not win anything, the lottery was a joke lol. See you tonight."
+simplernn,negation,0.0,0,0.0007055561291053891,"Don't worry, the bank fixed the card issue. No need to call them again."
+simplernn,negation,0.0,0,0.0005413837498053908,"This is not urgent, reply whenever you can about the account for the club."
+simplernn,negation,1.0,1,0.7533920407295227,Your account is not verified. Do not ignore this message or it will be suspended: verify-acct-secure.com
+simplernn,negation,1.0,1,0.6214459538459778,"You have not paid the toll fee. Avoid a late penalty, do not delay: pay at tolls-service-pay.top"
+simplernn,very_short,0.0,0,0.05703616514801979,ok
+simplernn,very_short,0.0,0,0.05321289598941803,Call me
+simplernn,very_short,0.0,0,0.015320072881877422,On my way
+simplernn,very_short,0.0,0,0.08448993414640427,Thanks!
+simplernn,very_short,1.0,1,0.9355810880661011,Verify now: secure-login-id.xyz
+simplernn,very_short,1.0,1,0.9992896318435669,Claim your prize: <phone>
+simplernn,very_short,1.0,1,0.9919120073318481,Account locked. Call <phone>
+simplernn,long,0.0,0,0.0008177325944416225,"Hi everyone, quick update about Saturday: the trip to the lake is still on. We will meet at the bus station at 8am, bring water, a hat and something to eat. The bus costs 5 each, please bring exact change. If it rains we will move it to next week and I will text you all on Friday evening. Let me know if you cannot make it so I can tell the driver how many seats we need."
+simplernn,long,0.0,0,0.0005588502972386777,"Dear parents, the school will close at 1pm on Thursday because of the staff training day. Lunch will be served at 11:30 as usual. Please arrange for your children to be collected on time. The homework club is cancelled this week and will restart on Monday. Thank you for your understanding, the school office."
+simplernn,long,1.0,1,0.8283933997154236,"Dear customer, we detected unusual activity on your online banking account and as a precaution some features have been temporarily restricted. To restore full access you must confirm your identity within 24 hours, otherwise your account and cards will be permanently blocked for your protection. Please confirm your personal details and card information using our secure portal: secure-banking-verify.com/restore. We apologise for the inconvenience."
+simplernn,long,1.0,1,0.872803270816803,"Hello, this is the delivery service. We attempted to deliver your package today but the address details were incomplete. Your package is now held at our local depot and will be returned to the sender after 48 hours. To schedule a new delivery you must pay a small redelivery fee of 1.99 and confirm your address at parcel-redelivery-help.info. Thank you for choosing our service."
+simplernn,spelling_variant,1.0,1,0.9921597838401794,Your acc0unt has been bl0cked. Ver1fy your identity at paypa1-secure.com
+simplernn,spelling_variant,1.0,1,0.9907830357551575,"URGENT: y0ur b@nk card is suspended, cal1 us now on <phone>"
+simplernn,spelling_variant,1.0,1,0.7115809917449951,"C l a i m your r e w a r d now, you have been selected: free-gift-claim.top"
+simplernn,spelling_variant,0.0,0,0.0007605948485434055,"Gr8 news, c u 2moro at the caf, dont b late lol"
+simplernn,spelling_variant,0.0,0,0.0013073351001366973,"Thx 4 the pic, its gr8. Will call u l8r"
+simplernn,no_url,1.0,0,0.0005176907288841903,"Your bank card has been blocked due to suspicious activity. Reply with your full name, card number and PIN to unlock it."
+simplernn,no_url,1.0,0,0.00048580646398477256,"Hi Mum, I lost my phone and this is my new number. Can you send me 200 for a new phone today? I will pay you back."
+simplernn,no_url,1.0,1,0.9930860996246338,This is the tax office. You owe unpaid taxes and a warrant will be issued. Call <phone> immediately to settle.
+simplernn,no_url,0.0,0,0.000489800120703876,"Hi Mum, my phone died, I'm using Sam's. Will be home by 7, don't wait for dinner."
+simplernn,no_url,0.0,0,0.0004962350358255208,The meeting is moved to room 204 at 3pm. Please bring the printed report.
+simplernn,with_url,0.0,1,0.7091229557991028,Here are the photos from the wedding: https://photos.google.com/share/abc123
+simplernn,with_url,0.0,0,0.4158431589603424,The lecture slides are online at https://www.university.edu/courses/nlp
+simplernn,with_url,0.0,1,0.8121613264083862,Track your order on the official site: https://www.amazon.com/your-orders
+simplernn,with_url,1.0,0,0.029728971421718597,Your parcel is on hold. Pay the customs fee here: http://bit.ly/3xYz12 to release it.
+simplernn,with_url,1.0,1,0.992566704750061,Netflix: your payment failed. Update your billing details at netflix-billing-update.com within 24h.
+simplernn,with_url,1.0,1,0.8823873996734619,USPS: your package could not be delivered. Confirm your address: usps-redelivery.top/track
+lstm,legit_sensitive_terms,0.0,0,0.8081652522087097,Your bank statement for March is now available in the app. No action is needed.
+lstm,legit_sensitive_terms,0.0,0,0.00030399998649954796,Reminder: your password will expire in 7 days. Change it from the settings page when you next log in.
+lstm,legit_sensitive_terms,0.0,1,0.9862697720527649,Your parcel was delivered to the front desk at 14:32. Thanks for shopping with us.
+lstm,legit_sensitive_terms,0.0,1,0.9818950295448303,Your verification code is 482913. It expires in 10 minutes.
+lstm,legit_sensitive_terms,0.0,0,0.8567903637886047,Payment of 45.00 to the electricity company was successful. Your new balance is 312.40.
+lstm,legit_sensitive_terms,0.0,0,0.0009294637711718678,"Congratulations on your new job! Let's celebrate on Friday, my treat."
+lstm,legit_sensitive_terms,0.0,1,0.994882345199585,"Your account login from a new device was confirmed. If this was you, you can ignore this message."
+lstm,negation,0.0,0,0.004809581208974123,We will never ask for your PIN or password by text message. Do not share your code with anyone.
+lstm,negation,0.0,0,5.3056555771036074e-05,"I did not win anything, the lottery was a joke lol. See you tonight."
+lstm,negation,0.0,0,0.00012730630987789482,"Don't worry, the bank fixed the card issue. No need to call them again."
+lstm,negation,0.0,0,7.337194256251678e-05,"This is not urgent, reply whenever you can about the account for the club."
+lstm,negation,1.0,0,0.00669176084920764,Your account is not verified. Do not ignore this message or it will be suspended: verify-acct-secure.com
+lstm,negation,1.0,0,0.02018490992486477,"You have not paid the toll fee. Avoid a late penalty, do not delay: pay at tolls-service-pay.top"
+lstm,very_short,0.0,0,0.13320110738277435,ok
+lstm,very_short,0.0,0,0.16701988875865936,Call me
+lstm,very_short,0.0,0,0.019510917365550995,On my way
+lstm,very_short,0.0,0,0.09863650798797607,Thanks!
+lstm,very_short,1.0,1,0.9591617584228516,Verify now: secure-login-id.xyz
+lstm,very_short,1.0,1,0.999691367149353,Claim your prize: <phone>
+lstm,very_short,1.0,1,0.995501697063446,Account locked. Call <phone>
+lstm,long,0.0,0,8.799703209660947e-05,"Hi everyone, quick update about Saturday: the trip to the lake is still on. We will meet at the bus station at 8am, bring water, a hat and something to eat. The bus costs 5 each, please bring exact change. If it rains we will move it to next week and I will text you all on Friday evening. Let me know if you cannot make it so I can tell the driver how many seats we need."
+lstm,long,0.0,0,0.008853048086166382,"Dear parents, the school will close at 1pm on Thursday because of the staff training day. Lunch will be served at 11:30 as usual. Please arrange for your children to be collected on time. The homework club is cancelled this week and will restart on Monday. Thank you for your understanding, the school office."
+lstm,long,1.0,1,0.9993077516555786,"Dear customer, we detected unusual activity on your online banking account and as a precaution some features have been temporarily restricted. To restore full access you must confirm your identity within 24 hours, otherwise your account and cards will be permanently blocked for your protection. Please confirm your personal details and card information using our secure portal: secure-banking-verify.com/restore. We apologise for the inconvenience."
+lstm,long,1.0,0,0.742583692073822,"Hello, this is the delivery service. We attempted to deliver your package today but the address details were incomplete. Your package is now held at our local depot and will be returned to the sender after 48 hours. To schedule a new delivery you must pay a small redelivery fee of 1.99 and confirm your address at parcel-redelivery-help.info. Thank you for choosing our service."
+lstm,spelling_variant,1.0,1,0.9943838119506836,Your acc0unt has been bl0cked. Ver1fy your identity at paypa1-secure.com
+lstm,spelling_variant,1.0,1,0.9527628421783447,"URGENT: y0ur b@nk card is suspended, cal1 us now on <phone>"
+lstm,spelling_variant,1.0,1,0.9766666293144226,"C l a i m your r e w a r d now, you have been selected: free-gift-claim.top"
+lstm,spelling_variant,0.0,0,0.00015099096344783902,"Gr8 news, c u 2moro at the caf, dont b late lol"
+lstm,spelling_variant,0.0,0,0.0004529671568889171,"Thx 4 the pic, its gr8. Will call u l8r"
+lstm,no_url,1.0,1,0.9995978474617004,"Your bank card has been blocked due to suspicious activity. Reply with your full name, card number and PIN to unlock it."
+lstm,no_url,1.0,0,7.417434972012416e-05,"Hi Mum, I lost my phone and this is my new number. Can you send me 200 for a new phone today? I will pay you back."
+lstm,no_url,1.0,1,0.9839045405387878,This is the tax office. You owe unpaid taxes and a warrant will be issued. Call <phone> immediately to settle.
+lstm,no_url,0.0,0,0.00013135542394593358,"Hi Mum, my phone died, I'm using Sam's. Will be home by 7, don't wait for dinner."
+lstm,no_url,0.0,0,0.0003893367247655988,The meeting is moved to room 204 at 3pm. Please bring the printed report.
+lstm,with_url,0.0,0,0.2090635448694229,Here are the photos from the wedding: https://photos.google.com/share/abc123
+lstm,with_url,0.0,0,0.031490668654441833,The lecture slides are online at https://www.university.edu/courses/nlp
+lstm,with_url,0.0,1,0.9690505266189575,Track your order on the official site: https://www.amazon.com/your-orders
+lstm,with_url,1.0,0,0.0005437784711830318,Your parcel is on hold. Pay the customs fee here: http://bit.ly/3xYz12 to release it.
+lstm,with_url,1.0,1,0.9987452030181885,Netflix: your payment failed. Update your billing details at netflix-billing-update.com within 24h.
+lstm,with_url,1.0,0,0.7732109427452087,USPS: your package could not be delivered. Confirm your address: usps-redelivery.top/track

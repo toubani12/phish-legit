@@ -1,0 +1,61 @@
+{
+  "chosen_variant": "lower+url+num (default)",
+  "norm": {
+    "lower": true,
+    "mask_url": true,
+    "mask_email": true,
+    "mask_phone": true,
+    "mask_num": true
+  },
+  "rule": "default unless another variant beats it by > 1 SE (5-fold group CV on train) on both feature sets",
+  "cv_table": [
+    {
+      "variant": "raw_case",
+      "features": "word12",
+      "cv_ap_mean": 0.998,
+      "cv_ap_std": 0.0008
+    },
+    {
+      "variant": "raw_case",
+      "features": "char25",
+      "cv_ap_mean": 0.9942,
+      "cv_ap_std": 0.0049
+    },
+    {
+      "variant": "lower",
+      "features": "word12",
+      "cv_ap_mean": 0.9984,
+      "cv_ap_std": 0.0011
+    },
+    {
+      "variant": "lower",
+      "features": "char25",
+      "cv_ap_mean": 0.9951,
+      "cv_ap_std": 0.0051
+    },
+    {
+      "variant": "lower+url",
+      "features": "word12",
+      "cv_ap_mean": 0.9976,
+      "cv_ap_std": 0.0017
+    },
+    {
+      "variant": "lower+url",
+      "features": "char25",
+      "cv_ap_mean": 0.9921,
+      "cv_ap_std": 0.0118
+    },
+    {
+      "variant": "lower+url+num (default)",
+      "features": "word12",
+      "cv_ap_mean": 0.9956,
+      "cv_ap_std": 0.0013
+    },
+    {
+      "variant": "lower+url+num (default)",
+      "features": "char25",
+      "cv_ap_mean": 0.9926,
+      "cv_ap_std": 0.0076
+    }
+  ]
+}

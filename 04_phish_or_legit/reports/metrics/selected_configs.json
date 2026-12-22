@@ -1,0 +1,97 @@
+{
+  "logreg": {
+    "features": "word12+char25",
+    "C": 0.3,
+    "class_weight": null
+  },
+  "_baselines": {
+    "logreg": {
+      "features": "word12",
+      "C": 1.0,
+      "class_weight": null
+    },
+    "mlp": {
+      "hidden": [
+        256,
+        64
+      ],
+      "dropout": 0.3,
+      "lr": 0.001,
+      "weight_decay": 0.0,
+      "batch_size": 64,
+      "pos_weight": null,
+      "features": "word12"
+    },
+    "simplernn": {
+      "emb_dim": 64,
+      "hidden": 64,
+      "dropout": 0.3,
+      "lr": 0.001,
+      "weight_decay": 0.0,
+      "batch_size": 64,
+      "max_len": 64,
+      "pos_weight": null,
+      "min_freq": 2
+    },
+    "lstm": {
+      "emb_dim": 64,
+      "hidden": 64,
+      "dropout": 0.3,
+      "lr": 0.001,
+      "weight_decay": 0.0,
+      "batch_size": 64,
+      "max_len": 64,
+      "pos_weight": null,
+      "min_freq": 2
+    }
+  },
+  "_budget": {
+    "logreg": "grid 42 configs",
+    "mlp": "random 16 of 192",
+    "simplernn": "random 16 of 384",
+    "lstm": "random 16 of 384 (same configs as SimpleRNN)",
+    "selection_seed": 0,
+    "tolerance_ap": 0.002
+  },
+  "_norm": {
+    "lower": true,
+    "mask_url": true,
+    "mask_email": true,
+    "mask_phone": true,
+    "mask_num": true
+  },
+  "mlp": {
+    "features": "word12+char25",
+    "hidden": [
+      512,
+      128
+    ],
+    "dropout": 0.2,
+    "lr": 0.001,
+    "weight_decay": 0.0,
+    "batch_size": 32,
+    "pos_weight": null
+  },
+  "simplernn": {
+    "min_freq": 2,
+    "emb_dim": 128,
+    "hidden": 64,
+    "dropout": 0.5,
+    "lr": 0.001,
+    "weight_decay": 0.0,
+    "batch_size": 32,
+    "max_len": 64,
+    "pos_weight": null
+  },
+  "lstm": {
+    "min_freq": 2,
+    "emb_dim": 64,
+    "hidden": 128,
+    "dropout": 0.5,
+    "lr": 0.001,
+    "weight_decay": 0.0,
+    "batch_size": 32,
+    "max_len": 64,
+    "pos_weight": "balanced"
+  }
+}

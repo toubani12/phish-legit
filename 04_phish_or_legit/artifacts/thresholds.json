@@ -1,0 +1,18 @@
+{
+  "logreg": {
+    "reference": 0.5,
+    "val_f1_optimal": 0.18724385404843638
+  },
+  "mlp": {
+    "reference": 0.5,
+    "val_f1_optimal": 0.4931052625179291
+  },
+  "simplernn": {
+    "reference": 0.5,
+    "val_f1_optimal": 0.4168793857097626
+  },
+  "lstm": {
+    "reference": 0.5,
+    "val_f1_optimal": 0.918472409248352
+  }
+}

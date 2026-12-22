@@ -1,0 +1,8 @@
+{
+  "name": "logreg",
+  "cfg": {
+    "features": "word12+char25",
+    "C": 0.3,
+    "class_weight": null
+  }
+}
