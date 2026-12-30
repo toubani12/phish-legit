@@ -1,0 +1,12 @@
+# Dépendances de la démo v2 sur Streamlit Community Cloud (Linux x86_64, Python 3.14 obligatoire).
+# Streamlit Cloud lit ce fichier en premier car il est à côté de streamlit_app.py ; sinon il prendrait ../../uv.lock,
+# qui installe la version GPU de PyTorch. Mêmes versions que ../requirements.txt, avec PyTorch CPU.
+# Lien direct plutôt que --extra-index-url : sinon uv prend aussi d'anciennes versions de requests/urllib3 sur cet index.
+# En local, utiliser `uv sync`.
+numpy==2.5.4
+pandas==3.1.0
+scikit-learn==1.9.1
+scipy==1.18.1
+joblib==1.6.0
+streamlit==1.66.1
+torch @ https://download.pytorch.org/whl/cpu/torch-2.16.0%2Bcpu-cp314-cp314-manylinux_2_28_x86_64.whl
