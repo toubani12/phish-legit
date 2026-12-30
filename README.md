@@ -96,6 +96,12 @@ licence n'est pas explicite, et `src.data.fetch` les retélécharge avec vérifi
 cd 04_phish_or_legit && ../.venv/bin/streamlit run app/streamlit_app.py
 ```
 
+### Déployer la démo v2 sur Streamlit Community Cloud
+
+Sur https://share.streamlit.io, « Create app » : dépôt `toubani12/phish-legit`, branche `master`, fichier principal
+`04_phish_or_legit/app/streamlit_app.py`, et **Python 3.14** dans « Advanced settings ». Les dépendances viennent de
+`04_phish_or_legit/app/requirements.txt` (PyTorch CPU). L'ancienne démo (v1) est une application séparée.
+
 ## Version 1 (lab d'origine)
 
 Le lab d'origine (TF-IDF + Naive Bayes / LR sur 2 000 messages synthétiques + 1 500 SMS UCI, où le spam était
